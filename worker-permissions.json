@@ -1,0 +1,5 @@
+{
+  "identity": "service-account-preview-worker",
+  "job": "Make previews of team-a's submitted documents",
+  "can_read": ["storage/*"]
+}
